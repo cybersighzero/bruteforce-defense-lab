@@ -73,7 +73,7 @@ pip install flask requests
 
 ### Start the login server
 ```bash
-pip install flask requests
+python app.py
 ```
 
 ### Run the attack simulation (in a new terminal)
@@ -103,3 +103,4 @@ It runs on localhost and does not target real systems or accounts.
 [@cybersighzero](https://github.com/cybersighzero)
 
 Feedback or ideas? Drop an [issue](https://github.com/cybersighzero/WeakSauce/issues) or submit a pull request!
+
